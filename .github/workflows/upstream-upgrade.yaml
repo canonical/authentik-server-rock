@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   analyse:
-    uses: canonical/identity-team/.github/workflows/_rock-upstream-upgrade.yaml@00995831ff788db43992012900820edf7967305f # v1.19.2
+    uses: canonical/identity-team/.github/workflows/_rock-upstream-upgrade.yaml@757289bb4cb3ca639bbc49945b07749a6432c4a0 # v1.20.1
     secrets:
       PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
